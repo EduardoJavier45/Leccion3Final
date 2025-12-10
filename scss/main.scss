@@ -1,0 +1,15 @@
+// Archivo principal SASS - Importa todos los parciales
+
+// Base
+@import 'base/variables';
+@import 'base/mixins';
+@import 'base/reset';
+
+// Layout
+@import 'layout/header';
+@import 'layout/footer';
+@import 'layout/layout';
+
+// Components
+@import 'components/place-card';
+@import 'components/detail-view';

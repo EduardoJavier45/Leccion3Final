@@ -1,0 +1,32 @@
+// Estilos para el footer
+.weather-app__footer {
+  background-color: $bg-dark;
+  color: $text-light;
+  padding: $spacing-lg 0;
+  margin-top: $spacing-xl;
+  
+  &-content {
+    text-align: center;
+    
+    p {
+      margin-bottom: $spacing-xs;
+      
+      &:last-child {
+        margin-bottom: 0;
+      }
+    }
+    
+    a {
+      color: $secondary-color;
+      
+      &:hover {
+        text-decoration: underline;
+      }
+    }
+  }
+  
+  &-info {
+    font-size: $font-size-small;
+    color: $text-muted;
+  }
+}

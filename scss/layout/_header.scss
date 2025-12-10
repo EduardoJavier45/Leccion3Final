@@ -1,0 +1,35 @@
+// Estilos para el header y navbar
+.weather-app__header {
+  background-color: $primary-color;
+  box-shadow: $box-shadow;
+  
+  .navbar {
+    padding: $spacing-sm $spacing-md;
+    
+    &-brand {
+      color: $text-light;
+      font-size: $font-size-h3;
+      font-weight: bold;
+      
+      &:hover {
+        color: $secondary-color;
+      }
+    }
+    
+    &-nav {
+      .nav-link {
+        color: $text-light;
+        margin: 0 $spacing-xs;
+        
+        &:hover {
+          color: $secondary-color;
+        }
+        
+        &.active {
+          color: $secondary-color;
+          font-weight: bold;
+        }
+      }
+    }
+  }
+}

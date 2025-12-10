@@ -1,0 +1,43 @@
+// Estilos generales de layout
+.weather-app {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  
+  &__main {
+    flex: 1;
+    padding: $spacing-lg 0;
+  }
+  
+  &__section {
+    margin-bottom: $spacing-xl;
+    
+    &-title {
+      font-size: $font-size-h2;
+      color: $primary-color;
+      margin-bottom: $spacing-md;
+      text-align: center;
+    }
+    
+    &-subtitle {
+      font-size: $font-size-h3;
+      color: $text-muted;
+      margin-bottom: $spacing-sm;
+      text-align: center;
+    }
+  }
+}
+
+// Contenedor para las cards
+.places-grid {
+  display: grid;
+  gap: $spacing-md;
+  
+  @include respond-to(tablet) {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  
+  @include respond-to(desktop) {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}

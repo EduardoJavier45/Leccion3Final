@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="App de Clima - Información meteorológica de las principales ciudades de Chile">
+    <title>App de Clima - Chile</title>
+    
+    <!-- Bootstrap 4 CSS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css">
+    
+    <!-- Font Awesome para íconos -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- CSS Compilado desde SASS -->
+    <link rel="stylesheet" href="css/main.css">
+</head>
+<body class="weather-app">
+    
+    <!-- Header con Navbar -->
+    <header class="weather-app__header">
+        <nav class="navbar navbar-expand-lg navbar-dark">
+            <div class="container">
+                <a class="navbar-brand" href="index.html">
+                    <i class="fas fa-cloud-sun"></i> App de Clima Chile
+                </a>
+                <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav ml-auto">
+                        <li class="nav-item">
+                            <a class="nav-link active" href="index.html">
+                                <i class="fas fa-home"></i> Inicio
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#about">
+                                <i class="fas fa-info-circle"></i> Acerca de
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Contenido Principal -->
+    <main class="weather-app__main">
+        <div class="container">
+            
+            <!-- Sección de título -->
+            <section class="weather-app__section">
+                <h1 class="weather-app__section-title">Clima en Chile</h1>
+                <p class="weather-app__section-subtitle">Información meteorológica actualizada de las principales ciudades</p>
+            </section>
+
+            <!-- Grid de lugares/ciudades -->
+            <section class="weather-app__section">
+                <div class="row">
+                    
+                    <!-- Card 1: Santiago -->
+                    <div class="col-12 col-md-6 col-lg-4 mb-4">
+                        <div class="place-card place-card--sunny">
+                            <img src="https://picsum.photos/400/200?random=1" alt="Santiago" class="place-card__image">
+                            <div class="place-card__body">
+                                <div class="place-card__header">
+                                    <h3 class="place-card__title">Santiago</h3>
+                                    <i class="fas fa-sun place-card__weather-icon"></i>
+                                </div>
+                                <div class="place-card__temperature">22°C</div>
+                                <p class="place-card__description">Soleado</p>
+                                <div class="place-card__info">
+                                    <span><i class="fas fa-tint"></i> 45%</span>
+                                    <span><i class="fas fa-wind"></i> 12 km/h</span>
+                                </div>
+                                <a href="detalle.html?ciudad=santiago" class="place-card__button">Ver detalles</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Card 2: Valparaíso -->
+                    <div class="col-12 col-md-6 col-lg-4 mb-4">
+                        <div class="place-card place-card--cloudy">
+                            <img src="https://picsum.photos/400/200?random=2" alt="Valparaíso" class="place-card__image">
+                            <div class="place-card__body">
+                                <div class="place-card__header">
+                                    <h3 class="place-card__title">Valparaíso</h3>
+                                    <i class="fas fa-cloud place-card__weather-icon"></i>
+                                </div>
+                                <div class="place-card__temperature">18°C</div>
+                                <p class="place-card__description">Nublado</p>
+                                <div class="place-card__info">
+                                    <span><i class="fas fa-tint"></i> 65%</span>
+                                    <span><i class="fas fa-wind"></i> 18 km/h</span>
+                                </div>
+                                <a href="detalle.html?ciudad=valparaiso" class="place-card__button">Ver detalles</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Card 3: Concepción -->
+                    <div class="col-12 col-md-6 col-lg-4 mb-4">
+                        <div class="place-card place-card--rainy">
+                            <img src="https://picsum.photos/400/200?random=3" alt="Concepción" class="place-card__image">
+                            <div class="place-card__body">
+                                <div class="place-card__header">
+                                    <h3 class="place-card__title">Concepción</h3>
+                                    <i class="fas fa-cloud-rain place-card__weather-icon"></i>
+                                </div>
+                                <div class="place-card__temperature">15°C</div>
+                                <p class="place-card__description">Lluvioso</p>
+                                <div class="place-card__info">
+                                    <span><i class="fas fa-tint"></i> 85%</span>
+                                    <span><i class="fas fa-wind"></i> 22 km/h</span>
+                                </div>
+                                <a href="detalle.html?ciudad=concepcion" class="place-card__button">Ver detalles</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Card 4: La Serena -->
+                    <div class="col-12 col-md-6 col-lg-4 mb-4">
+                        <div class="place-card place-card--sunny">
+                            <img src="https://picsum.photos/400/200?random=4" alt="La Serena" class="place-card__image">
+                            <div class="place-card__body">
+                                <div class="place-card__header">
+                                    <h3 class="place-card__title">La Serena</h3>
+                                    <i class="fas fa-sun place-card__weather-icon"></i>
+                                </div>
+                                <div class="place-card__temperature">20°C</div>
+                                <p class="place-card__description">Despejado</p>
+                                <div class="place-card__info">
+                                    <span><i class="fas fa-tint"></i> 40%</span>
+                                    <span><i class="fas fa-wind"></i> 15 km/h</span>
+                                </div>
+                                <a href="detalle.html?ciudad=laserena" class="place-card__button">Ver detalles</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Card 5: Temuco -->
+                    <div class="col-12 col-md-6 col-lg-4 mb-4">
+                        <div class="place-card place-card--cloudy">
+                            <img src="https://picsum.photos/400/200?random=5" alt="Temuco" class="place-card__image">
+                            <div class="place-card__body">
+                                <div class="place-card__header">
+                                    <h3 class="place-card__title">Temuco</h3>
+                                    <i class="fas fa-cloud-sun place-card__weather-icon"></i>
+                                </div>
+                                <div class="place-card__temperature">14°C</div>
+                                <p class="place-card__description">Parcialmente nublado</p>
+                                <div class="place-card__info">
+                                    <span><i class="fas fa-tint"></i> 70%</span>
+                                    <span><i class="fas fa-wind"></i> 20 km/h</span>
+                                </div>
+                                <a href="detalle.html?ciudad=temuco" class="place-card__button">Ver detalles</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Card 6: Punta Arenas -->
+                    <div class="col-12 col-md-6 col-lg-4 mb-4">
+                        <div class="place-card place-card--snowy">
+                            <img src="https://picsum.photos/400/200?random=6" alt="Punta Arenas" class="place-card__image">
+                            <div class="place-card__body">
+                                <div class="place-card__header">
+                                    <h3 class="place-card__title">Punta Arenas</h3>
+                                    <i class="fas fa-snowflake place-card__weather-icon"></i>
+                                </div>
+                                <div class="place-card__temperature">5°C</div>
+                                <p class="place-card__description">Nevando</p>
+                                <div class="place-card__info">
+                                    <span><i class="fas fa-tint"></i> 90%</span>
+                                    <span><i class="fas fa-wind"></i> 35 km/h</span>
+                                </div>
+                                <a href="detalle.html?ciudad=puntaarenas" class="place-card__button">Ver detalles</a>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </section>
+
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="weather-app__footer">
+        <div class="container">
+            <div class="weather-app__footer-content">
+                <p><strong>App de Clima Chile</strong> - Información meteorológica de las principales ciudades</p>
+                <p class="weather-app__footer-info">Proyecto educativo - Módulo 3</p>
+                <p class="weather-app__footer-info">Desarrollado por Eduardo Javier UC &copy; 2025</p>
+                <p><a href="#top">Volver arriba <i class="fas fa-arrow-up"></i></a></p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap 4 JS -->
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/js/bootstrap.bundle.min.js"></script>
+    
+    <!-- JS personalizado -->
+    <script src="js/main.js"></script>
+</body>
+</html>
