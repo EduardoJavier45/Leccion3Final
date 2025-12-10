@@ -283,7 +283,7 @@ Para cada ciudad se muestran:
 
 ## 👨‍💻 Autor
 
-**Eduardo Javier UC**
+**Eduardo Javier Perez Espindola**
 
 ---
 
